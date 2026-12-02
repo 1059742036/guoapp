@@ -1,0 +1,78 @@
+# 在 GitHub Actions 的 macOS runner 上打未签名 iOS IPA（fork 自 Xanerix/guoapp 用）
+#
+# 与原仓库 .github/workflows/build.yml 的 ios job 的区别：
+#   1. runs-on: xcode-27  ->  macos-latest（原 job 用作者自托管 runner，fork 后不存在会一直排队）
+#   2. 去掉 HONGGUO_DEPLOY_KEY 私有仓库 checkout（fork 没有这个 secret），内置模块留空
+#   3. 不再依赖 prepare job 的「只能在 main 手动发布 + tag 不能重复」限制
+#
+# 用法：把本文件放到 .github/workflows/build-ios-fork.yml，推到 fork 的 main，
+#      Actions -> Build unsigned iOS IPA (fork) -> Run workflow -> 下载 ios-unsigned 制品。
+
+name: Build unsigned iOS IPA (fork)
+
+on:
+  workflow_dispatch:
+    inputs:
+      bundle_example:
+        description: 内置示例模块 native/module_example/jsexample（无站源时便于验证界面）
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ios-fork-${{ github.ref }}
+  cancel-in-progress: false
+
+env:
+  GOPROXY: https://proxy.golang.org,direct
+  GOSUMDB: sum.golang.org
+  PYTHONUTF8: '1'
+  # 不内置任何站源：hongguo 是私有仓库，fork 拉不到；站源改用应用内「在线仓库 / 手动」安装
+  BUNDLED_MODULES: ${{ inputs.bundle_example && 'native/module_example/jsexample' || '' }}
+
+jobs:
+  ios:
+    runs-on: macos-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: native/go.mod
+          cache-dependency-path: native/go.sum
+
+      - uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.47.9'
+          channel: stable
+          cache: true
+
+      - name: Check toolchain
+        shell: bash
+        run: |
+          set -euo pipefail
+          xcode-select -p
+          xcodebuild -version
+          xcrun --sdk iphoneos --show-sdk-path
+          if ! command -v pod >/dev/null 2>&1; then brew install cocoapods; fi
+          pod --version
+          go version
+          flutter --version
+          flutter precache --ios
+
+      - name: Build unsigned IPA
+        run: python3 scripts/build_ios.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ios-unsigned
+          path: dist/ios/*
+          if-no-files-found: error
+          retention-days: 14
