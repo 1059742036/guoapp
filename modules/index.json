@@ -1,0 +1,649 @@
+{
+  "format": 1,
+  "modules": [
+    {
+      "id": "bundled-hongguo",
+      "name": "多多红果",
+      "version": "1.1.14",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.1.14",
+      "sha256": {
+        "manifest.json": "6282a4ef6c114c27f75eb321d21e3090441e609380e5ecea7acdeb0881a91e39",
+        "main.js": "d21e87fe11708c81d4536934ceb784edce42340f47e5ed70540fd954151adaca"
+      }
+    },
+    {
+      "id": "huangguo",
+      "name": "黄果短剧",
+      "version": "1.1.4",
+      "description": "黄果 AI 短剧：AI 站 + 视频站 + App 源三路子源，含成人内容，请确认已满 18 岁",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.1.4",
+      "sha256": {
+        "manifest.json": "17c020fddb020fad3c0659a4f7064d672a645cda93c3c3159058ddacd674ed1c",
+        "main.js": "d0fd7ef51ac31e8d057b20a75c4ea430148c3f794469033c2de516b11b86b72b"
+      }
+    },
+    {
+      "id": "bundled-57duanju",
+      "name": "57短剧",
+      "version": "1.0.11",
+      "description": "57短剧：合集 /dramas/{数字}/，单集 /events/{数字}/。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.11",
+      "sha256": {
+        "manifest.json": "4089ca0805c06d9f34d2c7ae7e0c5dbebacc531d5eb6d1887582166ff9d7542e",
+        "main.js": "a4e5738a408613216f58b27ff6663ef9a0c2ce695416a2e09f7e7973dd309bc3"
+      }
+    },
+    {
+      "id": "bundled-91duanju",
+      "name": "91短剧",
+      "version": "1.0.15",
+      "description": "91短剧：详情 /{分类}/{数字ID}-{拼音slug}/，集数 详情URL+{集数}/；主站不通自动切官方镜像（222.nrmrpjvcz.cc 等）。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.15",
+      "sha256": {
+        "manifest.json": "bc07d5384418f406422173eb215d46391d9c2a263526d5093c637308752ee86c",
+        "main.js": "114825b7cf2286b986ccea3f8d77149c80f6bd8d8f30ffef1dedf14f2244c356"
+      }
+    },
+    {
+      "id": "bundled-shenye",
+      "name": "深夜短剧",
+      "version": "1.0.10",
+      "description": "深夜短剧：详情 /detail/{id}/，集数 /play/{id}-1-{集数}/。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.10",
+      "sha256": {
+        "manifest.json": "95481833252faeb91daef1b922f9a200405d3832b734c597933a4cb226aad0f8",
+        "main.js": "f8e7b141f85e2dd8d277377773eaae763fff0b57a50a7365eabb4092529f0895"
+      }
+    },
+    {
+      "id": "bundled-51duanju",
+      "name": "51短剧",
+      "version": "1.0.13",
+      "description": "51短剧：入口 51dj20.com 跳转线路 aa/ab/ac.dtfjefgfr.cc；详情 /video/{id}/，第2集起 /video/{id}/ep-{n}/。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.13",
+      "sha256": {
+        "manifest.json": "9eff8dfddb0a65ef6e2d3c596074a53b5ad0847dacf5641b25239aa806c9769b",
+        "main.js": "3811d3fce08429ec4bd9467b1b25e82ce0d09f3895c93a20a70889e01a5c32c8"
+      }
+    },
+    {
+      "id": "ext-aiguo",
+      "name": "爱果短剧",
+      "version": "1.0.9",
+      "description": "爱果短剧(aigo)：最新更新/黄果短剧/爱果原创/魔改短剧 四个分类，关键词搜索与翻页；页面直接解析剧集列表与分集，播放走站点自己的播放会话接口取 HLS 地址。该站除第 1 集外需要登录账号才能播放，第 2 集起需在 App 插件页登录爱果账号后才能播（1.0.4 起 App 插件页有登录入口）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.9",
+      "sha256": {
+        "manifest.json": "a14ccf283d276c5858d666a705ddf89f1e13910a9d2ce4ce32a2bfb4031a4957",
+        "main.js": "1c681ad80ae2cf7b59523d17b85c00139ad46800bec7efeb9c0a26142cad1bb8"
+      }
+    },
+    {
+      "id": "ext-chengguo",
+      "name": "橙果短剧",
+      "version": "1.0.4",
+      "description": "橙果短剧(chengguodj)：橙果原创/AI短剧/真人短剧/AI魔改/AI漫剧 5 条线路 + 15 个题材标签，关键词搜索与翻页；站点接口响应是 AES 加密的，插件内解密后直取 m3u8 播放列表。封面走站点自己的图片代理（原图是加密封面，直连显示不出来）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。；v1.0.2：play() 集号解析兼容 i",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.4",
+      "sha256": {
+        "manifest.json": "adec58b9e50c22e940b8fa78450c827ce644b5b241d40b4814085cf637c57358",
+        "main.js": "254c614e6a7d251ad6549f42da909a540c5104f1c9572dcc8be9073afb4788fb"
+      }
+    },
+    {
+      "id": "ext-dsd",
+      "name": "帝果",
+      "version": "1.1.4",
+      "description": "帝果（dsd.com.se）：独家精选 / 中文字幕 / 最新无码 / 无码破解 / 最新中文 / 最新免费，关键词搜索。VIP 专享片自动解析真实片源（已实测 20/20 可播）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.1.4",
+      "sha256": {
+        "manifest.json": "a85202d41409340d7607e586c255f2ac1e4b35279706f578c280b435ff0e3562",
+        "main.js": "36c8f4ed54e882c98924a3bd8f8a0488a5977375455ff546f0f87bb7c082d10b"
+      }
+    },
+    {
+      "id": "ext-duanjuhe",
+      "name": "短剧合集",
+      "version": "1.0.3",
+      "description": "四个片库聚合的短剧频道（影视天堂 / 量子片库 / 非凡片库 / 如意片库）。首页按更新时间混排最新短剧，也能按片库分开浏览，一次搜遍四个库。播放直取 m3u8 直链，没有年龄确认、没有会员墙；某个片库挂了，其余照常出片。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "a91960655a479cfae9645a1e84faef7b4a915e55086d7318873f8550a130fcd4",
+        "main.js": "4b27ae35c5a4879e201fe98037b15133aa29f03365ae2d89cd2d0a32617376d0"
+      }
+    },
+    {
+      "id": "ext-huangju",
+      "name": "剧果",
+      "version": "1.0.5",
+      "description": "剧果（huangju.net）：最新 / 热门 / 成人 / 都市 / 青春等分类，关键词搜索。修复播放报「网络连接失败」：每次播放重新取签名、中转发布后回读校验并自动切备用通道、播放前实测片源分片连通性，连不上给出明确提示。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.5",
+      "sha256": {
+        "manifest.json": "9f476ea1f16f6af3dcd3b48a595da4f4201fee9f72bf1cbd383fd4e55601967d",
+        "main.js": "96cd14b49ab62fd2142e29808556869ff5538fd1b7f9f8d6316c4ca09132a554"
+      }
+    },
+    {
+      "id": "ext-jinguoduanju",
+      "name": "禁果短剧",
+      "version": "1.3.4",
+      "description": "禁果短剧（jinguoduanju.app）：推荐 / 热度 / 原创分类 / 标签筛选，关键词搜索。片源地址由服务端预先整理，播放不需要设备发送登录凭证，换网络也能播。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.3.4",
+      "sha256": {
+        "manifest.json": "dade1bcf4b70c2d1955d25086946a8a78316e14c5a539aa95b888c2cdc8e38e1",
+        "main.js": "5c1ad9e1cda0e433ff4c2f9816903463d73dcab8a234d5d094cb8fa97ba66aec"
+      }
+    },
+    {
+      "id": "ext-yeguo",
+      "name": "野果",
+      "version": "1.2.9",
+      "description": "野果短剧(yeguodj 系列):主题/设定/背景/时间/推荐筛选,关键词搜索;接口响应自带加密,插件内解开直取 m3u8。列表与详情封面使用站点明文图源(逐条补全+7天缓存);分集编号改为纯数字传输,兼容宿主截断/改写,播放多路自校准(映射表→剧号/集号→分集重拉→剧名找回),失败直说原因。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.2.9",
+      "sha256": {
+        "manifest.json": "5e1e1d4f084ca192ed42ae64c2bcf41059a076c60ec63e0588841b5981d6e4b1",
+        "main.js": "4dbeb06effc6380b6d72211750e0983ec5fac8ae30dcef27e431a04cd69869a5"
+      }
+    },
+    {
+      "id": "ext-yesheai",
+      "name": "夜社短剧",
+      "version": "1.0.4",
+      "description": "夜社短剧（yesheai.com）。成人短剧 / 国产短剧 / 海外短剧 / 动漫 / AI漫剧 / 电影 / 网剧 / 综艺，分类浏览带翻页、关键词搜索、详情选集、HLS 播放。播放清单由插件自己整理成绝对地址，自建片源与采集片源都能直接播。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.4",
+      "sha256": {
+        "manifest.json": "8213030a48e14402ad95e4a1d7c08d9dbe15568c3329ccee17dc3275065aeea1",
+        "main.js": "7ed345f19c0ff4f12175aeb3f6321dec7f108df8c4c27600f3633103cf4a9454"
+      }
+    },
+    {
+      "id": "bundled-huangguaduanju",
+      "name": "黄瓜短剧",
+      "version": "1.0.6",
+      "description": "黄瓜短剧：黄果平台 AI 短剧；接口 POST /api/v1/home、/api/v1/channels/{频道}?page={n}、/api/v1/search、/api/v1/dramas/{slug}、/api/v1/dramas/{slug}/episodes/{n}（AES-128-CBC 加密请求/响应，MD5(SHA256) 签名）；播放取 media.source_url 的 m",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.6",
+      "sha256": {
+        "manifest.json": "e1b1d261b7310f1fdad8de76efb3ad28f9bc65a6eeaf16192fa79294194261bc",
+        "main.js": "a550e5454020c75a0aeb7a742e6eced901f70ae548d7b889e941898c0163239f"
+      }
+    },
+    {
+      "id": "ext-chaoduan",
+      "name": "超短剧",
+      "version": "1.0.4",
+      "description": "超短剧（chaoduan.net）：AI成人短剧站，最新上线 / 热门 / 评分 / 集数最多 / 成人向 / 主流剧情 / 动漫风格 + 都市、校园、逆袭、古风、奇幻、禁忌、人妻、母子 8 个题材，关键词搜索，一次给全站结果。播放全程免登录：插件取到当集片源后直接交给播放器拉 CDN 上的 m3u8，画质原样。三条线路自动切换，片源地址本地缓存 6 小时。更多片源与插件更新见 TG 频道〖多多纯",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.4",
+      "sha256": {
+        "manifest.json": "806d86b6fd6e6b89a32d95bb4d0c441f64ed986b520b7979033135c95a021b23",
+        "main.js": "1b9a48608b6680f1224c8fa2c2079f64c9e24705903739feeae42dfb7a222c5f"
+      }
+    },
+    {
+      "id": "bundled-noyboiwy",
+      "name": "汽水短剧",
+      "version": "1.0.9",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 汽水短剧：详情 /drama/{uuid}，集数 /drama/{uuid}/{集数}，分类/搜索/首页均可浏览。 v1.0.8 根治 HTTP 428：站点播放清单要登录态 Cookie，播放器本身不带；插件取到清单后转存公开地址再播，播放器不再需要凭证，分片仍直连官方 CDN。 v1.0.9 修好封面：站点封面是加密 .bnc",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.9",
+      "sha256": {
+        "manifest.json": "ea318d795c2a443b3424364fcce22c5c420eefafa462f6bc9e1ff6e5cf32ac32",
+        "main.js": "435f4239367faa5bc52e0f3972f93644ff380c2ff9e02edaae2212616da4679b"
+      }
+    },
+    {
+      "id": "bundled-youzidj",
+      "name": "柚子短剧",
+      "version": "2.0.1",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 柚子短剧 · 换源播放版 v2.0.1（播放失败修复）。列表/分类/搜索/详情/封面仍走柚子原站，播放自动换到能直接出流的源（黑桃短剧 → AI深夜短剧 → 汽水短剧），播放页会写明当前用的是哪个源、这个源有多少集。 本版修复：①黑桃播放页要过年龄确认，某些手机上取不到地址（报「换源播放失败」）——现在播放页按多组请求头真试，取不",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v2.0.1",
+      "sha256": {
+        "manifest.json": "0dc775dcbd81f35d0db3f90e29b1ac00461e445520969b912ede06b3d7ac4314",
+        "main.js": "5b626f7fd3a54d85bec0bc2878f9ab503547e5e8f18945bf24a7fe14ba73947f"
+      }
+    },
+    {
+      "id": "bundled-duanju84",
+      "name": "短剧巴士",
+      "version": "1.0.1",
+      "description": "短剧巴士：最新/推荐/男频/女频；详情 /duanju/{id}.html；播放页 player_aaaa 取 m3u8（流 CDN 只认中国 IP，须挂回国梯子）。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "93f711cf142882a1778beafd3c78a217d098d8876179b5624f617e2f91ec738f",
+        "main.js": "b255f4c6ecbe718255c9388f5f4b5458614e3fd1a865c931b1ab35bc09747b7c"
+      }
+    },
+    {
+      "id": "bundled-lizhi",
+      "name": "荔枝短剧",
+      "version": "1.0.1",
+      "description": "荔枝短剧：33 个分类（18 个站点分类 + 全部/热门/热播周榜 + 热门标签），全站 858 部，50 条一页可翻页，关键词搜索；封面已解密托管，列表和详情正常出图；播放走站点带签名 HLS 清单，现取现用。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "1c71a1753bb7ae7af9588f70271f7e3b2d404b86b5791201b518e87588ca5162",
+        "main.js": "1435ce3c2c73061dc8e54845576dfa09a94e9772d446403e5319b571e8cf569e"
+      }
+    },
+    {
+      "id": "bundled-xiaotang",
+      "name": "小唐短剧",
+      "version": "1.0.1",
+      "description": "小唐短剧（bikamanhuaapp.com）：最新/排行榜/全部视频/26 个题材分类，关键词搜索；详情选集直取每集 m3u8。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "99bd31f0ef8774676bcc7ae377a95b075c42238cd1feb3ae8cca4154d9f70f77",
+        "main.js": "b8dd2fc35f01db59ae12e2a1bc5440bc56c0c573750e324c69dc8a1197b49bc5"
+      }
+    },
+    {
+      "id": "bundled-xiangjiao",
+      "name": "香蕉短剧",
+      "version": "1.0.3",
+      "description": "香蕉短剧（xjai1.com）：只收完全免费的剧，会员/金币剧与只免费第 1 集的混合剧不进列表；全站免费约 1%，列表会往后多扫几页凑数。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "953d4147bcbdc7e577237e43047f1c33dfcb68eed56fab62e2a0ad7671342366",
+        "main.js": "b084cab3a2744f6743704597086e39799364c12ec93373e294ab472d4a1fb093"
+      }
+    },
+    {
+      "id": "bundled-duodu",
+      "name": "多读短剧",
+      "version": "1.0.0",
+      "description": "多读短剧（duodutek 接口）：甜宠/逆袭/热血/现代/古代五个分类，列表与分集走接口，播放取直链 m3u8；站内没有搜索。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "d7d85605ea759ba9b68572e3a19b976f25956e56f0b96f013d879a371eef69c1",
+        "main.js": "28025f3f9b8a38c79ec1ff928a340d1d485078b120a416f0fe9bc695cad82c20"
+      }
+    },
+    {
+      "id": "bundled-xigua",
+      "name": "西瓜短剧",
+      "version": "1.0.0",
+      "description": "西瓜短剧：短剧/电影/电视剧/AI短剧四个分类，列表与搜索走公开接口，详情与播放走游客登录换直链；主站不通自动切 www 备份域。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "1a55f3fa0af86861892849e0dc0b0976a2f03222f990b0e4162600d78e28cbf4",
+        "main.js": "e1259a6c01724cbe36f93baa8f2617950108b22e4c636951f7aef964b9c10fb1"
+      }
+    },
+    {
+      "id": "bundled-guoguo",
+      "name": "果果短剧",
+      "version": "1.0.1",
+      "description": "果果短剧：短剧/电影/电视剧/动漫四个分类，关键词搜索与翻页；详情按线路选集，播放走直链 m3u8。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "a483295bc2a7e8374dc01970a52c9dcdd2b964d5ab7fd34dcd9ff2b0761153ce",
+        "main.js": "2fd869f1c4449d0b8bcfae1bdcb5e7729ceb05ad13640bc6d18db416f492f823"
+      }
+    },
+    {
+      "id": "bundled-hudie",
+      "name": "南瓜影视",
+      "version": "1.0.1",
+      "description": "南瓜影视（nangua1.tv）：电影/电视剧/综艺/动漫/短剧/纪录片/体育/华人/音乐/游戏",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "cfdcb05136157774204df9708962c4148c609aa79fc8a2b3b1de5683b6b673f8",
+        "main.js": "1fd672ba21339bb184d5ab737a7974960f5a33556447d7a6c2757efaf530cdd2"
+      }
+    },
+    {
+      "id": "bundled-nuomi",
+      "name": "糯米短剧",
+      "version": "1.0.1",
+      "description": "糯米短剧：热播/新剧/VIP/标签分类，关键词搜索与翻页；详情按集选集，播放走直链 m3u8（国内/国外双线路）。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "f8fff7f97df3fe293a1f4c549523e12dbcb55b29678d9fe1b47c2f216adfb541",
+        "main.js": "467bd210786b4bf2c4a1866c05031bc6fd3934e939ad602dc712bad4a8df5024"
+      }
+    },
+    {
+      "id": "bundled-xiaokonglong",
+      "name": "恐龙短剧",
+      "version": "1.0.3",
+      "description": "恐龙短剧：真人短剧在线观看，列表/搜索/选集，播放走明文 mp4 直链。简介首行带频道信息。更多片源与插件更新见 TG 频道〖多多纯净软件分享〗@yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "a3743079dd37fcab5397dbd95d2118fb5b56cd0de29a168f69ef15b5b9624b0b",
+        "main.js": "e9d86ea5b2aa86fea753e99b884b6851b52780c7437bd26b7a363363803f28f5"
+      }
+    },
+    {
+      "id": "ext-heitaodj",
+      "name": "黑桃短剧",
+      "version": "1.0.3",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】  黑桃短剧（heitaodj.com）：成人向短剧站，MacCMS 系统，全站约 1470 部。  播放：全站每一集的真实地址事先整理成片库，点集直接从片库取地址开播，不经过站点的确认页，也不会卡在弹窗上。  内容：首页推荐 / 本周热播 / 最新更新混合首页，23 个题材分类（现代都市、古装传奇、仙侠玄幻、科幻脑洞、灵异悬疑、家",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "c5abd764c6bc0031c47b1f91c9dac08a740fa4b7dda16eaf7f1c7c45fc801602",
+        "main.js": "b652191eb961f8a53ca4dba2af7db344cca57f5d61c7982432977b870fd987ab"
+      }
+    },
+    {
+      "id": "bundled-huanghuo",
+      "name": "黄火短剧",
+      "version": "1.0.3",
+      "description": "黄火短剧：AI 成人短剧/漫剧/成人视频，列表/分类/搜索/选集，播放走站内 HLS 直链。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "403cbc93a6064d102003a7d9badc83bfdaeecf3c2e2b70bb271073d9344ca0b6",
+        "main.js": "ccf7beb7b33d56765976cf0cbb2e2eba4ef17a5592b65fcaa25c21f6812d0e16"
+      }
+    },
+    {
+      "id": "bundled-xifan",
+      "name": "喜番短剧",
+      "version": "1.0.7",
+      "description": "番喜短剧：快手 tube 接口，精选/新剧/真人/漫剧/完结与题材分类，关键词搜索；详情按 100 集分块取全集，播放走直链 m3u8。",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.7",
+      "sha256": {
+        "manifest.json": "9ecba2f3cdfb1e627bf4b961c202c4d0f6a469913b83687c349323c2da8bc5dd",
+        "main.js": "f772ed8747ab47d855e9bdc81cbae4ae7c8f3b36d7f00baa99fb45c7945db7fe"
+      }
+    },
+    {
+      "id": "music-qq",
+      "name": "QQ 音乐",
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 QQ 音乐外部插件：搜歌、官方榜单、推荐歌单、歌词翻译、网页登录与音频解析",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "451228f9f116068d3436bf1c18339b3d90b4e8d4a5800994099b635677f297ec",
+        "main.js": "cd5ae367863175b99091d9b596fa7481ef66904899851c972638811e98cb96e5"
+      }
+    },
+    {
+      "id": "music-catalog",
+      "name": "全平台音乐目录（洛雪伴侣）",
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 免登录聚合网易云/QQ/酷狗/汽水四平台搜歌、热榜、推荐歌单与歌词，专为搭配洛雪自定义音源（.js）播放无损直链而设计",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "84af297c465b1e881397a53b9a36e65ef24bd42fa18560e86399a5b75dc1d421",
+        "main.js": "4b2ab12ce01c285e2db49b012e78685ef9810320e1edcd70e846c5f3ce1119c3"
+      }
+    },
+    {
+      "id": "music-qishui",
+      "name": "汽水音乐",
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 汽水音乐外部插件：官方热榜与歌单、歌词、网页登录与直连音频解析",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "19b9c8c4d5adad74fbd189e389afb418b004de60a470aa0d7c0487971ff3a3a1",
+        "main.js": "6541ec4ba2711c4caecc2d9d47672a97587e814436c46d4d60e730246ac54155"
+      }
+    },
+    {
+      "id": "music-netease",
+      "name": "网易云音乐",
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 网易云音乐外部插件：搜歌、官方榜单、推荐歌单、日推与私人 FM、歌手/专辑、歌词翻译、扫码/网页登录与云歌单同步",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "34d89c9cbf7237775a4f791205d6334e492827de0478dbc6ca2c78dec66cae12",
+        "main.js": "12ebe4652fbdd833fcfeb928ed4f7051480dbf1479f6f4d9fb01e5fe16cf9a6e"
+      }
+    },
+    {
+      "id": "music-kugou",
+      "name": "酷狗音乐",
+      "version": "1.0.0",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 酷狗音乐外部插件：搜歌、官方榜单、精准歌词、网页登录与音频解析",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "f02555662606a395d45702888e092df57252326848747b2f1be088c61aa2723f",
+        "main.js": "3c52dc2d34c656848b36bc896de61a441d83f73be08576c7960abf0d70284054"
+      }
+    },
+    {
+      "id": "bundled-wowxxx",
+      "name": "WOWXXX",
+      "version": "1.2.0",
+      "description": "WOWXXX：免费高级片聚合站，片商/女优/类别/搜索，点选集直接播最高画质（2160p/720p/480p），播放走站内签名直链。简介首行带频道信息。更多片源与插件更新见 TG 频道多多纯净软件分享 @yydsys。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.2.0",
+      "sha256": {
+        "manifest.json": "dc416019948c57d2c670ee53ffe3764f08ea25a367aa6e619442ab319c16fb5c",
+        "main.js": "3cd7c91332ad1b48bb911a51476ea4f9a95779a6edd24100a3f924774fc672b5"
+      }
+    },
+    {
+      "id": "bundled-fenghuang",
+      "name": "凤凰短剧",
+      "version": "1.0.1",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】  凤凰免费AI：AI成人短剧、AI剧集、AI成人漫剧，另有麻豆与番号内容，全站免费，无登录。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "bd2b6ad7169c95de6432af6efc95a7fa8090ef1e799501f5448f4d069cb18af8",
+        "main.js": "a9f6fed3841d9f87a10cee4f9accc2b9cf19b2dfca91dc952ed2a4e322bfc65d"
+      }
+    },
+    {
+      "id": "hp-popkontv-shortvideo",
+      "name": "韩国Pop",
+      "version": "1.0.1",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 韩国主播短视频，支持推荐、分页与 MP4 播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "d0b3923d6d89c3e9bfbb63ee1042729551878935ba5b8c80011780d85e1ebd1d",
+        "main.js": "59c5afb0a3e12a324dd4f6007a1c7d686663828d6d72398a6d20191cdb0e35ab"
+      }
+    },
+    {
+      "id": "hp-soop-shortvideo",
+      "name": "SOOP",
+      "version": "1.0.1",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 SOOP 短视频（源自 Hentai-Park，含 18+ 内容） ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "6396e0c4921939d99b1ae92a7aff5e8a9261c7aa843e36c9f186c70229114770",
+        "main.js": "37ab26bfbeba31f7b3d3f614de185968c9bbf4017d78464348e85513c3234a63"
+      }
+    },
+    {
+      "id": "hp-rouvideo-drama",
+      "name": "肉短剧",
+      "version": "1.0.3",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 AI短剧，支持推荐、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.3",
+      "sha256": {
+        "manifest.json": "e2e7a37b8a0841157d391a3136e318f3d242025c879aa9ad1f0356bbc05e1199",
+        "main.js": "34f6e5fdeacdbbeecfc957a307fa1022b55e8ab57bd396d644190420aa87e066"
+      }
+    },
+    {
+      "id": "hp-huangdou",
+      "name": "黄豆短剧",
+      "version": "1.0.6",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 AI短剧与漫剧，支持分类、排行、搜索和分集播放 ｜ 来源：github.com/twobirdsfly/Hentai-Park",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.6",
+      "sha256": {
+        "manifest.json": "0189698c280e424c06b6e1b26de7c850c91fd3aaa99ad57fc8cc8d5c1bf5604e",
+        "main.js": "b350d2d96a8415aee78082ef0ffe99c6a3dbdf0c5de62e86d739666a793cdcb1"
+      }
+    },
+    {
+      "id": "bundled-91porn",
+      "name": "91Porn",
+      "version": "1.0.16",
+      "description": "【本插件由TG频道〖多多纯净软件分享〗提供，频道号@yydsys】 91Porn 视频列表、分类、搜索、详情与播放地址解析。",
+      "api": 1,
+      "adult": true,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.16",
+      "sha256": {
+        "manifest.json": "c06cc0701ab611ec5944df64af4d7104172903183751b89851b9e17ae2a648da",
+        "main.js": "397689c18a86c2c6db816a65c54a72a5bf08bd60614b88f0f9c74c7694ef752e"
+      }
+    },
+    {
+      "id": "novel-fanqie",
+      "name": "番茄小说",
+      "version": "1.0.0",
+      "description": "番茄小说官网（fanqienovel.com）只读源：书城推荐、排行榜、详情、目录与正文；正文的字体混淆在插件内解码",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "671fab549259c7b2257c2a4b983a88553f7d2a73d8574a8b30b707dd80051e02",
+        "main.js": "f447643128da47c41f56ee4d4066b0e36dc5b937c5a43e1dbd26a593190e86a8"
+      }
+    },
+    {
+      "id": "bundled-xs99",
+      "name": "99小说",
+      "version": "1.0.1",
+      "description": "99小说（99xs.sbs）只读源：最新更新、9 个分类、搜索、详情、目录与正文；一篇文章按页拆成多章",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.1",
+      "sha256": {
+        "manifest.json": "05c4e33f01fdc374b23a4643ef58aa1cbfeb1e9a64b28f160065cc5874640ae8",
+        "main.js": "f7e533eb393feaa1b907787c09d94befac37e543482aa2f329a3a6adcb61fbff"
+      }
+    },
+    {
+      "id": "bundled-xbookcn",
+      "name": "xbook小说",
+      "version": "1.0.0",
+      "description": "xbook小说（xbookcn.net）只读源：长篇目录、短篇 8 分类、双站搜索、详情、目录与正文；长篇按 label 目录分章，短篇一帖一篇",
+      "api": 1,
+      "adult": false,
+      "repo": "1059742036/guoapp-modules",
+      "tag": "v1.0.0",
+      "sha256": {
+        "manifest.json": "e8897d7aa59de84fe1fd9b72f35e7d6218073e37faad88d66ebc3fa92c37005c",
+        "main.js": "adccf931b84788b0c310f4af905cb01f36c274304bd9729f9cd4870b6f9cb2b6"
+      }
+    }
+  ]
+}
